@@ -1,6 +1,6 @@
-import { useState, type ReactNode } from 'react';
+import type { ReactNode } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowLeft, ArrowUpRight, Download, Printer } from 'lucide-react';
+import { ArrowLeft, ArrowUpRight } from 'lucide-react';
 import { artistAssets, artistProfile } from '../data/artist';
 import { artistBiography } from '../data/artistBiography';
 import { soundArchiveProjects, archiveAssetUrl, type MusicPlatform } from '../data/soundArchive';
@@ -10,7 +10,6 @@ import { spotifyWrappedScreens, spotifyWrappedYear } from '../data/spotifyWrappe
 import { statisticsConfig } from '../data/statistics';
 import { siteConfig } from '../config/siteConfig';
 import { useLanguage } from '../context/LanguageContext';
-import { downloadBiographyText } from '../utils/downloads';
 import { SocialBrandIcon } from '../components/ui/SocialBrandIcons';
 
 const platforms: { id: MusicPlatform; label: string }[] = [
@@ -23,7 +22,6 @@ const platforms: { id: MusicPlatform; label: string }[] = [
 const numbers = new Intl.NumberFormat('en-US', { notation: 'compact', maximumFractionDigits: 1 });
 const sectionClass = 'py-12 sm:py-14 border-b border-[var(--border-subtle)] print:py-7';
 const headingClass = 'font-mono-meta text-xs uppercase tracking-[0.18em] text-[var(--accent)] mb-6';
-const actionClass = 'inline-flex items-center gap-2 px-4 py-3 border border-[var(--border-subtle)] hover:border-[var(--accent)] font-mono-meta text-[10px] sm:text-[11px] tracking-[0.1em] cursor-pointer transition-colors';
 
 function ExternalLink({ href, children }: { href: string; children: ReactNode }) {
   return <a href={href} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 text-[var(--text-secondary)] hover:text-[var(--accent)] transition-colors">{children}<ArrowUpRight size={13} className="shrink-0" aria-hidden="true" /></a>;
@@ -32,23 +30,6 @@ function ExternalLink({ href, children }: { href: string; children: ReactNode })
 export default function PressKit() {
   const { language, t, pick } = useLanguage();
   const isFr = language === 'fr';
-  const [preparingPrint, setPreparingPrint] = useState(false);
-  const printPressKit = async () => {
-    setPreparingPrint(true);
-    let timeout: ReturnType<typeof setTimeout> | undefined;
-    try {
-      const images = Array.from(document.querySelectorAll<HTMLImageElement>('main img'));
-      images.forEach((image) => { image.loading = 'eager'; });
-      await Promise.race([
-        Promise.allSettled([document.fonts.ready, ...images.map((image) => image.decode())]),
-        new Promise<void>((resolve) => { timeout = setTimeout(resolve, 8000); }),
-      ]);
-      window.print();
-    } finally {
-      clearTimeout(timeout);
-      setPreparingPrint(false);
-    }
-  };
   const releaseDate = upcomingProject.expectedRelease === 'TBA' || !upcomingProject.expectedRelease
     ? (isFr ? 'Date à annoncer' : 'To be announced') : upcomingProject.expectedRelease;
   const metrics = statisticsConfig.metrics.filter((metric) => metric.value !== null);
@@ -64,18 +45,12 @@ export default function PressKit() {
       <div className="max-w-[1200px] mx-auto px-5 sm:px-8 lg:px-12 print:px-0">
         <div className="no-print flex flex-wrap items-center justify-between gap-5 pb-7 mb-10 border-b border-[var(--border-subtle)]">
           <Link to="/" className="inline-flex items-center gap-2 font-mono-meta text-xs tracking-[0.1em] hover:text-[var(--accent)]"><ArrowLeft size={16} />{t.pressKit.backHome}</Link>
-          <div className="flex flex-wrap gap-3">
-            <button type="button" onClick={() => downloadBiographyText(language)} className={actionClass}><Download size={14} />{t.pressKit.downloadBio}</button>
-            <a href={artistAssets.pressPortrait} download="MOUUNIR-Press-Portrait.jpg" className={actionClass}><Download size={14} />{isFr ? 'PORTRAIT PRESSE (.JPG)' : 'PRESS PORTRAIT (.JPG)'}</a>
-            {siteConfig.epk.staticPdfUrl && <a href={siteConfig.epk.staticPdfUrl} download className={actionClass}><Download size={14} />{t.pressKit.downloadPdf}</a>}
-            <button type="button" onClick={printPressKit} disabled={preparingPrint} className={`${actionClass} disabled:opacity-50`}><Printer size={14} />{preparingPrint ? (isFr ? 'PRÉPARATION…' : 'PREPARING…') : t.pressKit.printSavePdf}</button>
-          </div>
         </div>
 
         <section aria-labelledby="epk-title" className="grid grid-cols-1 md:grid-cols-12 gap-8 lg:gap-12 items-center pb-12 border-b border-[var(--border-subtle)] print-avoid-break">
           <div className="md:col-span-7">
             <p className={headingClass}>{t.pressKit.epkLabel}</p>
-            <h1 id="epk-title" className="font-display font-extrabold uppercase tracking-[0.01em] leading-[0.9] text-[clamp(3.5rem,10vw,7.5rem)]">{artistProfile.name}<span className="text-[var(--accent)]">.</span></h1>
+            <h1 id="epk-title" className="w-fit border-b-[3px] border-[var(--accent)] pb-4 font-display font-extrabold uppercase tracking-[0.01em] leading-[0.9] text-[clamp(3.5rem,10vw,7.5rem)]">{artistProfile.name}</h1>
             <p className="font-mono-meta text-[11px] tracking-[0.12em] leading-relaxed text-[var(--text-secondary)] mt-5">{pick(artistBiography.subtitle)}</p>
             <p className="font-body text-base text-[var(--text-secondary)] mt-3">{pick(artistProfile.city)}</p>
             <p className="font-display text-2xl sm:text-3xl font-bold mt-8">{siteConfig.tagline}</p>

@@ -1,13 +1,12 @@
 import { Link } from 'react-router-dom';
-import { ArrowUpRight, Download } from 'lucide-react';
+import { ArrowUpRight } from 'lucide-react';
 import { artistAssets, artistProfile } from '../../data/artist';
 import { artistBiography } from '../../data/artistBiography';
 import { useLanguage } from '../../context/LanguageContext';
 import { ImageMaskReveal, Reveal } from '../animations/Reveal';
-import { downloadBiographyText } from '../../utils/downloads';
 
 export function About() {
-  const { language, t, pick } = useLanguage();
+  const { t, pick } = useLanguage();
   const metaFacts = [
     { label: t.about.metaLabels.artist, value: artistProfile.name },
     { label: t.about.metaLabels.origin, value: pick(artistProfile.city) },
@@ -71,7 +70,6 @@ export function About() {
             <p className="font-body text-sm font-semibold mt-3">{pick(artistBiography.attribution)}</p>
           </div>
           <div className="flex flex-wrap items-center gap-4 mt-8">
-            <button type="button" onClick={() => downloadBiographyText(language)} className="inline-flex items-center gap-2.5 px-5 py-3.5 bg-[var(--text-primary)] text-[var(--bg-main)] hover:bg-[var(--accent)] hover:text-white font-mono-meta text-xs tracking-[0.16em] transition-colors cursor-pointer"><Download className="w-4 h-4 shrink-0" strokeWidth={1.6} /><span>{t.about.downloadBio}</span></button>
             <Link to="/press-kit" className="inline-flex items-center gap-2 px-5 py-3.5 border border-[var(--border-subtle)] hover:border-[var(--accent)] font-mono-meta text-xs tracking-[0.16em] transition-colors"><span>{t.about.viewPressKit}</span><ArrowUpRight className="w-4 h-4 shrink-0" strokeWidth={1.6} /></Link>
           </div>
         </Reveal>

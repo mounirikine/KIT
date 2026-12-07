@@ -72,10 +72,10 @@ export function Navbar() {
           <Link
             to="/"
             onClick={() => handleAnchorClick('home')}
-            className="font-display text-2xl sm:text-[26px] font-extrabold tracking-[0.14em] whitespace-nowrap shrink-0 flex items-center gap-1.5"
+            className="relative font-display text-2xl sm:text-[26px] font-extrabold tracking-[0.14em] whitespace-nowrap shrink-0 inline-flex items-center"
           >
             <span>MOUUNIR</span>
-            <span className="inline-block w-1.5 h-1.5 bg-[var(--accent)]" aria-hidden="true" />
+            <span className="absolute left-0 right-0 -bottom-1 h-[2px] bg-[var(--accent)]" aria-hidden="true" />
           </Link>
 
           {/* Zone 2: Center Navigation Links */}
@@ -147,17 +147,6 @@ export function Navbar() {
 
             <ThemeToggle overHero={overHero} />
 
-            <Link
-              to="/press-kit"
-              className={`hidden md:inline-flex items-center gap-1.5 px-4 py-2 font-mono-meta text-[11px] tracking-[0.16em] whitespace-nowrap shrink-0 border transition-colors duration-200 ${
-                overHero
-                  ? 'border-[#F4F1EB] text-[#F4F1EB] hover:bg-[#F4F1EB] hover:text-[#090909]'
-                  : 'border-[var(--text-primary)] bg-[var(--text-primary)] text-[var(--bg-main)] hover:bg-[var(--accent)] hover:border-[var(--accent)] hover:text-[#F4F1EB]'
-              }`}
-            >
-              <span>{t.nav.downloadEpk}</span>
-              <ArrowUpRight className="w-3.5 h-3.5" strokeWidth={1.75} />
-            </Link>
 
             <button
               type="button"
@@ -244,14 +233,6 @@ export function Navbar() {
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                <Link
-                  to="/press-kit"
-                  onClick={() => setMobileOpen(false)}
-                  className="flex items-center justify-center gap-2 py-3.5 px-5 bg-[var(--text-primary)] text-[var(--bg-main)] font-mono-meta text-xs tracking-[0.16em]"
-                >
-                  <span>{t.nav.downloadEpk}</span>
-                  <ArrowUpRight className="w-4 h-4" />
-                </Link>
                 <Link
                   to="/private-listening"
                   onClick={() => setMobileOpen(false)}

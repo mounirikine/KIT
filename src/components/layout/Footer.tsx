@@ -1,4 +1,3 @@
-import { Link } from 'react-router-dom';
 import { ArrowUp, ArrowUpRight } from 'lucide-react';
 import { siteConfig } from '../../config/siteConfig';
 import { useLanguage } from '../../context/LanguageContext';
@@ -117,7 +116,7 @@ export function Footer() {
 
           <div className="md:col-span-3 space-y-3">
             <h3 className="font-mono-meta text-[11px] tracking-[0.2em] text-[var(--text-secondary)]">
-              {t.footer.contactTitle}
+              {t.nav.contact}
             </h3>
             <div className="space-y-2 font-mono-meta text-xs">
               <a
@@ -126,15 +125,6 @@ export function Footer() {
               >
                 {siteConfig.contact.email}
               </a>
-            </div>
-            <div className="pt-3 flex flex-col gap-2">
-              <Link
-                to="/press-kit"
-                className="inline-flex items-center justify-between px-4 py-2.5 border border-[var(--border-subtle)] hover:border-[var(--accent)] font-mono-meta text-[11px] tracking-[0.16em] transition-colors"
-              >
-                <span>{t.nav.downloadEpk}</span>
-                <ArrowUpRight className="w-3.5 h-3.5" />
-              </Link>
             </div>
           </div>
         </div>

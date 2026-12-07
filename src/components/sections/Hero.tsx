@@ -1,5 +1,4 @@
 import { useRef } from 'react';
-import { Link } from 'react-router-dom';
 import { motion, useReducedMotion, useScroll, useTransform } from 'motion/react';
 import { ArrowDown, ArrowUpRight } from 'lucide-react';
 import { artistAssets } from '../../data/artist';
@@ -156,13 +155,6 @@ export function Hero() {
               <ArrowUpRight className="w-4 h-4" strokeWidth={1.75} />
             </button>
 
-            <Link
-              to="/press-kit"
-              className="inline-flex items-center gap-2.5 px-6 py-3.5 border border-[#F4F1EB]/45 text-[#F4F1EB] font-mono-meta text-xs tracking-[0.18em] hover:border-[#F4F1EB] hover:bg-[#F4F1EB]/10 transition-colors duration-200 whitespace-nowrap"
-            >
-              <span>{t.hero.epkCta}</span>
-              <ArrowUpRight className="w-4 h-4" strokeWidth={1.75} />
-            </Link>
           </motion.div>
         </div>
 
@@ -174,9 +166,6 @@ export function Hero() {
           className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pt-4 border-t border-white/15"
         >
           <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
-            <span className="font-mono-meta text-[11px] tracking-[0.2em] text-[#F4F1EB]/80">
-              {t.hero.bottomMeta}
-            </span>
             <div className="flex items-center gap-3">
               {siteConfig.socials.map((soc) =>
                 soc.url ? (

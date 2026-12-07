@@ -47,7 +47,7 @@ export function downloadWordmarkSvg() {
   const svgContent = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 160" fill="none">
   <rect width="640" height="160" fill="#090909"/>
   <text x="48" y="108" fill="#F4F1EB" font-family="Arial Narrow, Impact, sans-serif" font-weight="800" font-size="96" letter-spacing="14">MOUUNIR</text>
-  <rect x="572" y="42" width="14" height="14" fill="#C92335"/>
+  <rect x="48" y="126" width="544" height="4" fill="#C92335"/>
 </svg>`;
   const blob = new Blob([svgContent], { type: 'image/svg+xml;charset=utf-8' });
   const url = URL.createObjectURL(blob);

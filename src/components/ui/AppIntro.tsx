@@ -11,7 +11,7 @@ export function RouteLoader() {
   const { language } = useLanguage();
   return (
     <div role="status" className="min-h-[70svh] flex flex-col items-center justify-center gap-5 bg-[var(--bg-main)] text-[var(--text-primary)]">
-      <span className="font-display text-4xl font-extrabold tracking-[0.08em]">MOUUNIR<span className="text-[var(--accent)]">.</span></span>
+      <span className="font-display text-4xl font-extrabold tracking-[0.08em] border-b-2 border-[var(--accent)] pb-2">MOUUNIR</span>
       <span className="h-px w-16 bg-[var(--accent)] motion-safe:animate-pulse" aria-hidden="true" />
       <span className="sr-only">{language === 'fr' ? 'Chargement de la page' : 'Loading page'}</span>
     </div>
@@ -75,7 +75,7 @@ export function AppIntro({ loadPage, preloadHero, onReady, onComplete }: {
     >
       <div className="absolute inset-0 film-grain pointer-events-none" aria-hidden="true" />
       <div className="relative flex items-center justify-between gap-4 font-mono-meta text-[10px] sm:text-[11px] tracking-[0.16em]">
-        <span className="inline-flex items-center gap-2.5"><span className="w-1.5 h-1.5 bg-[var(--accent)] rounded-full" />MOUUNIR</span>
+        <span className="inline-block border-b-2 border-[var(--accent)] pb-1">MOUUNIR</span>
         <span className="text-[var(--text-secondary)]">AGADIR · {isFr ? 'MAROC' : 'MOROCCO'}</span>
       </div>
 
@@ -87,11 +87,11 @@ export function AppIntro({ loadPage, preloadHero, onReady, onComplete }: {
               transition={{ duration: 1.5, repeat: Infinity, delay: index * 0.055, ease: 'easeInOut' }} />
           ))}
         </div>
-        <div aria-label="MOUUNIR" className="flex overflow-hidden font-display font-extrabold leading-[1.05] tracking-[0.015em] text-[clamp(3.5rem,17vw,14rem)]">
+        <div aria-label="MOUUNIR" className="relative flex overflow-hidden pb-3 sm:pb-5 font-display font-extrabold leading-[1.05] tracking-[0.015em] text-[clamp(3.5rem,17vw,14rem)]">
           {'MOUUNIR'.split('').map((letter, index) => (
             <motion.span key={index} aria-hidden="true" initial={reducedMotion ? false : { y: '110%', rotate: 5 }} animate={{ y: 0, rotate: 0 }} transition={{ duration: 0.8, delay: 0.15 + index * 0.055, ease: cinematicEase }} className="inline-block">{letter}</motion.span>
           ))}
-          <motion.span aria-hidden="true" initial={reducedMotion ? false : { opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.75 }} className="text-[var(--accent)]">.</motion.span>
+          <motion.span aria-hidden="true" initial={reducedMotion ? false : { scaleX: 0 }} animate={{ scaleX: 1 }} transition={{ delay: reducedMotion ? 0 : 0.65, duration: 0.5, ease: cinematicEase }} className="absolute bottom-0 left-0 right-0 h-[3px] sm:h-1 bg-[var(--accent)] origin-left" />
         </div>
         <motion.p initial={reducedMotion ? false : { opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.65, duration: 0.5 }} className="font-mono-meta text-[9px] sm:text-xs tracking-[0.2em] sm:tracking-[0.3em] text-[var(--text-secondary)] mt-5">SOUND. IDENTITY. VISION.</motion.p>
       </div>
