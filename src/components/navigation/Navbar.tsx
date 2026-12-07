@@ -232,13 +232,13 @@ export function Navbar() {
                 </div>
               </div>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div className="grid grid-cols-1 gap-3">
                 <Link
-                  to="/private-listening"
+                  to="/press-kit"
                   onClick={() => setMobileOpen(false)}
                   className="flex items-center justify-center gap-2 py-3.5 px-5 border border-[var(--border-subtle)] text-[var(--text-primary)] font-mono-meta text-xs tracking-[0.16em]"
                 >
-                  <span>{t.nav.privateRoom}</span>
+                  <span>{t.nav.pressKit}</span>
                   <ArrowUpRight className="w-4 h-4" />
                 </Link>
               </div>

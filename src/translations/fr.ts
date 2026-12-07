@@ -9,7 +9,7 @@ export const fr: TranslationDictionary = {
     visuals: 'VISUELS',
     contact: 'CONTACT',
     downloadEpk: 'TÉLÉCHARGER EPK',
-    privateRoom: 'ÉCOUTE PRIVÉE',
+    pressKit: 'VOIR LE PRESS KIT',
     menuOpen: 'Ouvrir le menu de navigation',
     menuClose: 'Fermer le menu de navigation',
   },

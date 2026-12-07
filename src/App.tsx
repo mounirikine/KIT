@@ -12,11 +12,9 @@ import { AppIntro, RouteLoader } from './components/ui/AppIntro';
 
 const loadHome = () => import('./pages/Home');
 const loadPressKit = () => import('./pages/PressKit');
-const loadPrivateListening = () => import('./pages/PrivateListening');
 const loadNotFound = () => import('./pages/NotFound');
 const Home = lazy(loadHome);
 const PressKit = lazy(loadPressKit);
-const PrivateListening = lazy(loadPrivateListening);
 const NotFound = lazy(loadNotFound);
 
 function AppExperience() {
@@ -25,7 +23,7 @@ function AppExperience() {
   const [introComplete, setIntroComplete] = useState(false);
   const revealPage = useCallback(() => setPageReady(true), []);
   const finishIntro = useCallback(() => setIntroComplete(true), []);
-  const loadPage = pathname === '/' ? loadHome : pathname === '/press-kit' ? loadPressKit : pathname === '/private-listening' ? loadPrivateListening : loadNotFound;
+  const loadPage = pathname === '/' ? loadHome : pathname === '/press-kit' ? loadPressKit : loadNotFound;
 
   return (
     <>
@@ -39,7 +37,6 @@ function AppExperience() {
               <Routes>
                 <Route path="/" element={<Home />} />
                 <Route path="/press-kit" element={<PressKit />} />
-                <Route path="/private-listening" element={<PrivateListening />} />
                 <Route path="*" element={<NotFound />} />
               </Routes>
             </Suspense>

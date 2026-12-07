@@ -1,6 +1,6 @@
 # MOUUNIR — Official Artist Website & Electronic Press Kit (EPK)
 
-Official digital experience, Electronic Press Kit (`/press-kit`), and industry private listening interface (`/private-listening`) for independent Moroccan rap and hip-hop artist **MOUUNIR**.
+Official digital experience and Electronic Press Kit (`/press-kit`) for independent Moroccan rap and hip-hop artist **MOUUNIR**.
 
 ## Tech Stack
 
@@ -41,12 +41,10 @@ All artist content is separated from UI components so you can edit everything in
 
 Replace placeholder imagery in `src/assets/images/` (or place new optimized `.webp`/`.jpg` assets in `public/images/`) and update the corresponding URLs in `src/data/artist.ts`, `src/data/discography.ts`, `src/data/projects.ts`, and `src/data/gallery.ts`.
 
-### Optional Backend & Private Listening
+### Contact Form
 
-- Copy `.env.example` to `.env.local` if you want to connect:
-  - `VITE_CONTACT_ENDPOINT` to override the default Formspree endpoint (`https://formspree.io/f/mpprwqzw`). Contact submissions use Formspree directly; configure its notification recipient as `mvner20@gmail.com` in the Formspree dashboard.
-  - `VITE_SUPABASE_URL` & `VITE_SUPABASE_ANON_KEY` for private listening authentication and signed audio URLs.
+- Set `VITE_CONTACT_ENDPOINT` in your environment to override the default Formspree endpoint (`https://formspree.io/f/mpprwqzw`). Contact submissions use Formspree directly; configure its notification recipient as `mvner20@gmail.com` in the Formspree dashboard.
 
 ## Deployment (Vercel / Netlify)
 
-Ensure single-page application routing falls back to `index.html` for `/press-kit` and `/private-listening`. Build command: `npm run build`, output directory: `dist`.
+Ensure single-page application routing falls back to `index.html` for `/press-kit`. Build command: `npm run build`, output directory: `dist`.

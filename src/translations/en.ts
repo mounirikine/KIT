@@ -7,7 +7,7 @@ export const en = {
     visuals: 'VISUALS',
     contact: 'CONTACT',
     downloadEpk: 'DOWNLOAD EPK',
-    privateRoom: 'PRIVATE LISTENING',
+    pressKit: 'VIEW PRESS KIT',
     menuOpen: 'Open navigation menu',
     menuClose: 'Close navigation menu',
   },
