@@ -1,9 +1,10 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { ArrowUpRight, Check, Copy } from 'lucide-react';
 import { siteConfig } from '../../config/siteConfig';
 import { useLanguage } from '../../context/LanguageContext';
 import { Reveal } from '../animations/Reveal';
 import { SocialBrandIcon } from '../ui/SocialBrandIcons';
+import { submitContactInquiry } from '../../utils/contact';
 
 interface ContactProps {
   preselectedCategory?: string;
@@ -18,6 +19,7 @@ export function Contact({ preselectedCategory }: ContactProps) {
   const [message, setMessage] = useState('');
 
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const submittingRef = useRef(false);
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
   const [statusMsg, setStatusMsg] = useState<string | null>(null);
   const [copied, setCopied] = useState(false);
@@ -44,6 +46,7 @@ export function Contact({ preselectedCategory }: ContactProps) {
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    if (submittingRef.current) return;
     setErrorMsg(null);
     setStatusMsg(null);
 
@@ -53,47 +56,27 @@ export function Contact({ preselectedCategory }: ContactProps) {
       return;
     }
 
+    submittingRef.current = true;
     setIsSubmitting(true);
-
-    if (siteConfig.backend.contactEndpoint) {
-      try {
-        const res = await fetch(siteConfig.backend.contactEndpoint, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            fullName: fullName.trim(),
-            email: email.trim(),
-            company: company.trim(),
-            inquiryType,
-            message: message.trim(),
-          }),
-        });
-        if (!res.ok) {
-          throw new Error('Request failed');
-        }
-        setStatusMsg(t.contact.form.serverSuccess);
-        setFullName('');
-        setEmail('');
-        setCompany('');
-        setMessage('');
-      } catch {
-        setErrorMsg(t.contact.form.serverError);
-      } finally {
-        setIsSubmitting(false);
-      }
-      return;
+    try {
+      await submitContactInquiry(siteConfig.backend.contactEndpoint, {
+        name: fullName.trim(),
+        email: email.trim(),
+        company: company.trim(),
+        inquiryType,
+        message: message.trim(),
+      });
+      setStatusMsg(t.contact.form.serverSuccess);
+      setFullName('');
+      setEmail('');
+      setCompany('');
+      setMessage('');
+    } catch {
+      setErrorMsg(t.contact.form.serverError);
+    } finally {
+      submittingRef.current = false;
+      setIsSubmitting(false);
     }
-
-    // Honest mailto fallback when no backend endpoint is configured
-    const subject = encodeURIComponent(`[MOUUNIR EPK] ${inquiryType} — ${fullName.trim()}`);
-    const body = encodeURIComponent(
-      `Name: ${fullName.trim()}\nEmail: ${email.trim()}\nCompany / Label: ${
-        company.trim() || 'N/A'
-      }\nInquiry Type: ${inquiryType}\n\nMessage:\n${message.trim()}`
-    );
-    window.location.href = `mailto:${siteConfig.contact.email}?subject=${subject}&body=${body}`;
-    setStatusMsg(t.contact.form.mailtoSuccess);
-    setIsSubmitting(false);
   };
 
   return (
@@ -231,7 +214,8 @@ export function Contact({ preselectedCategory }: ContactProps) {
 
           {/* Right Form */}
           <Reveal delay={0.18} className="lg:col-span-7">
-            <form onSubmit={handleSubmit} noValidate className="space-y-6">
+            <form action={siteConfig.backend.contactEndpoint} method="POST" onSubmit={handleSubmit} noValidate aria-busy={isSubmitting}>
+              <fieldset disabled={isSubmitting} className="space-y-6 min-w-0">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <div>
                   <label
@@ -242,6 +226,8 @@ export function Contact({ preselectedCategory }: ContactProps) {
                   </label>
                   <input
                     id="contact-name"
+                    name="name"
+                    autoComplete="name"
                     type="text"
                     required
                     value={fullName}
@@ -260,6 +246,8 @@ export function Contact({ preselectedCategory }: ContactProps) {
                   </label>
                   <input
                     id="contact-email"
+                    name="email"
+                    autoComplete="email"
                     type="email"
                     required
                     value={email}
@@ -280,6 +268,8 @@ export function Contact({ preselectedCategory }: ContactProps) {
                   </label>
                   <input
                     id="contact-company"
+                    name="company"
+                    autoComplete="organization"
                     type="text"
                     value={company}
                     onChange={(e) => setCompany(e.target.value)}
@@ -297,6 +287,7 @@ export function Contact({ preselectedCategory }: ContactProps) {
                   </label>
                   <select
                     id="contact-type"
+                    name="inquiryType"
                     value={inquiryType}
                     onChange={(e) => setInquiryType(e.target.value)}
                     className="w-full bg-[var(--bg-secondary)] border-b border-[var(--border-subtle)] focus:border-[var(--accent)] py-3 text-base text-[var(--text-primary)] outline-none transition-colors cursor-pointer"
@@ -319,6 +310,8 @@ export function Contact({ preselectedCategory }: ContactProps) {
                 </label>
                 <textarea
                   id="contact-message"
+                  name="message"
+                  minLength={5}
                   rows={5}
                   required
                   value={message}
@@ -354,6 +347,7 @@ export function Contact({ preselectedCategory }: ContactProps) {
                 <span>{isSubmitting ? t.contact.form.sending : t.contact.form.submit}</span>
                 <ArrowUpRight className="w-4 h-4" />
               </button>
+              </fieldset>
             </form>
           </Reveal>
         </div>

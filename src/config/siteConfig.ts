@@ -35,9 +35,9 @@ export const siteConfig = {
   },
 
   backend: {
-    // Optional endpoint for contact form submissions (e.g., Formspree or Supabase Edge Function).
-    // If null, the form validates cleanly and opens a pre-composed mailto fallback without faking server delivery.
-    contactEndpoint: import.meta.env.VITE_CONTACT_ENDPOINT || null,
+    // Formspree delivers submissions to the recipient configured in its dashboard.
+    // An environment variable can override this public form endpoint at build time.
+    contactEndpoint: import.meta.env.VITE_CONTACT_ENDPOINT?.trim() || 'https://formspree.io/f/mpprwqzw',
     supabaseUrl: import.meta.env.VITE_SUPABASE_URL || null,
     supabaseAnonKey: import.meta.env.VITE_SUPABASE_ANON_KEY || null,
   },

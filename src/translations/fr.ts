@@ -153,7 +153,7 @@ export const fr: TranslationDictionary = {
       message: 'Message',
       messagePlaceholder: 'Précisez votre projet, proposition ou demande d’écoute...',
       submit: 'ENVOYER LA DEMANDE',
-      sending: 'PRÉPARATION...',
+      sending: 'ENVOI EN COURS...',
       categories: [
         'Label Discographique',
         'Production',
@@ -168,7 +168,7 @@ export const fr: TranslationDictionary = {
         'Votre messagerie a été ouverte avec les détails de votre demande. Aucun serveur backend n’est connecté sur cette version statique—envoyez le message depuis votre client mail ou à mvner20@gmail.com.',
       serverSuccess: 'Votre demande a bien été transmise. Merci pour votre message.',
       serverError:
-        'Impossible de joindre le serveur configuré. Vous pouvez écrire directement à mvner20@gmail.com.',
+        'Votre message n’a pas pu être envoyé. Réessayez ou écrivez directement à mvner20@gmail.com.',
       copyEmail: 'COPIER L’EMAIL',
       copiedEmail: 'COPIÉ',
     },

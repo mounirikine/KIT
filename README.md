@@ -44,7 +44,7 @@ Replace placeholder imagery in `src/assets/images/` (or place new optimized `.we
 ### Optional Backend & Private Listening
 
 - Copy `.env.example` to `.env.local` if you want to connect:
-  - `VITE_CONTACT_ENDPOINT` for direct form submission (falls back to `mailto:` when unset).
+  - `VITE_CONTACT_ENDPOINT` to override the default Formspree endpoint (`https://formspree.io/f/mpprwqzw`). Contact submissions use Formspree directly; configure its notification recipient as `mvner20@gmail.com` in the Formspree dashboard.
   - `VITE_SUPABASE_URL` & `VITE_SUPABASE_ANON_KEY` for private listening authentication and signed audio URLs.
 
 ## Deployment (Vercel / Netlify)

@@ -151,7 +151,7 @@ export const en = {
       message: 'Message',
       messagePlaceholder: 'Share project scope, collaboration idea, or listening request...',
       submit: 'SEND INQUIRY',
-      sending: 'PREPARING...',
+      sending: 'SENDING...',
       categories: [
         'Record Label',
         'Production',
@@ -166,7 +166,7 @@ export const en = {
         'Your email client has been opened with your inquiry details. No backend server is connected in this static build—please send directly via your email client or email mvner20@gmail.com.',
       serverSuccess: 'Your inquiry has been transmitted successfully. Thank you for reaching out.',
       serverError:
-        'Unable to reach the configured submission endpoint. You can send your message directly to mvner20@gmail.com.',
+        'Your message could not be sent. Please try again or email mvner20@gmail.com directly.',
       copyEmail: 'COPY EMAIL',
       copiedEmail: 'COPIED',
     },
