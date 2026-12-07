@@ -1,0 +1,1212 @@
+# MOUUNIR — Cinematic Artist Website & Electronic Press Kit
+
+Act as an award-winning creative director, senior UI/UX designer, and expert frontend developer specializing in modern music websites, cinematic digital experiences, and premium artist branding.
+
+Build a complete, modern, immersive, production-ready official website and Electronic Press Kit (EPK) for **MOUUNIR**, an independent Moroccan rap and hip-hop artist.
+
+The website will be used to present the artist to record labels, music producers, managers, creative directors, and potential collaborators.
+
+The final result must feel like a premium international artist website designed by a world-class creative studio.
+
+---
+
+# 01. Creative Direction & Design Philosophy
+
+The website must follow a **Modern Cinematic Editorial Design** direction.
+
+Combine the visual aesthetics of:
+
+- Modern luxury fashion websites.
+- Cinematic movie campaigns.
+- Contemporary music magazines.
+- Premium independent record labels.
+- Experimental editorial typography.
+- Award-winning creative websites.
+- Modern photography portfolios.
+- Underground hip-hop culture.
+
+The design must communicate:
+
+- Artistic identity.
+- Mystery.
+- Confidence.
+- Ambition.
+- Authenticity.
+- Professionalism.
+- Creative independence.
+
+Use:
+
+- Full-screen cinematic photography.
+- Large, impactful typography.
+- Modern asymmetric layouts.
+- Beautiful negative space.
+- Subtle analog film grain.
+- Smooth visual transitions.
+- Carefully designed image compositions.
+- Modern editorial grids.
+- Thin borders and elegant dividers.
+- Minimal, sophisticated interface elements.
+
+Do not create a generic portfolio, SaaS landing page, corporate website, or traditional artist template.
+
+Avoid excessive cards, rounded containers, bright gradients, excessive glassmorphism, neon effects, and unnecessary decorative elements.
+
+Make photography and typography the central elements of the entire experience.
+
+---
+
+# 02. Color Palette & Theme System
+
+Implement two fully designed themes: Dark Mode and Light Mode.
+
+Dark Mode should be the default experience.
+
+## Dark Mode — Cinematic Black
+
+- Main Background: `#090909`
+- Secondary Background: `#111111`
+- Surface: `#191919`
+- Primary Text: `#F4F1EB`
+- Secondary Text: `#969696`
+- Accent: `#C92335`
+- Borders: `#292929`
+
+## Light Mode — Editorial Ivory
+
+- Main Background: `#F4F1EB`
+- Secondary Background: `#E9E6DF`
+- Surface: `#FFFFFF`
+- Primary Text: `#111111`
+- Secondary Text: `#656565`
+- Accent: `#B91D30`
+- Borders: `#D5D1C9`
+
+Dark Mode should feel like a cinematic music campaign.
+
+Light Mode should feel like a premium contemporary printed magazine.
+
+Do not simply invert the colors. Individually art-direct both themes.
+
+Use the accent red sparingly for important actions, active navigation, small metadata, and selected artistic details.
+
+Create a beautiful animated sun/moon theme switcher.
+
+Save the selected theme in localStorage and prevent theme flashing on initial load.
+
+Use centralized CSS variables for all design tokens.
+
+---
+
+# 03. Modern Artistic Typography
+
+Typography must be bold, distinctive, modern, and visually sophisticated.
+
+Use the following font combinations:
+
+- **Space Grotesk:** Modern headings and interface typography.
+- **Barlow Condensed:** Oversized cinematic headlines and artist name.
+- **Manrope:** Body text and professional descriptions.
+- **IBM Plex Mono:** Track information, section numbering, dates, and metadata.
+- **Bodoni Moda Italic:** Occasional artistic quotes and editorial accents.
+
+Use only the fonts necessary for each role and optimize font loading.
+
+Typography direction:
+
+- Oversized uppercase headings.
+- Condensed cinematic titles.
+- Carefully controlled letter spacing.
+- Strong editorial hierarchy.
+- Occasional outlined typography.
+- Artistic line breaks.
+- Large typography combined with small technical metadata.
+
+Use fluid typography with CSS clamp().
+
+Hero typography should feel like the title of a cinematic movie poster.
+
+All typography must remain readable and beautifully composed on mobile devices.
+
+---
+
+# 04. Global Website Structure
+
+Create a complete single-page website with the following sections:
+
+01 — Cinematic Image Hero
+
+02 — About the Artist / Biography
+
+03 — Artistic Universe
+
+04 — Music & Discography
+
+05 — Upcoming Project / 7 DAYS
+
+06 — Visual Archive & Music Videos
+
+07 — Audience & Statistics
+
+08 — Vision & Collaboration
+
+09 — Contact
+
+10 — Cinematic Footer
+
+Additional routes:
+
+- `/press-kit`
+- `/private-listening`
+- Custom 404 page.
+
+Use a consistent design language throughout the website, while giving each section its own unique visual composition.
+
+---
+
+# 05. Modern Navigation
+
+Create a floating minimalist navigation positioned over the hero photography.
+
+Initially, the navigation should have a transparent background with white text.
+
+Left:
+
+- Custom MOUUNIR typographic wordmark.
+
+Center:
+
+- HOME
+- ABOUT
+- MUSIC
+- PROJECTS
+- VISUALS
+- CONTACT
+
+Right:
+
+- EN / FR language switcher.
+- Dark/Light Mode switcher.
+- DOWNLOAD EPK button.
+
+When scrolling, transform the navigation into a refined theme-aware sticky header.
+
+Include:
+
+- Animated navigation links.
+- Active section indicator.
+- Smooth anchor scrolling.
+- Thin reading progress indicator.
+- Beautiful full-screen mobile navigation.
+- Animated mobile menu transitions.
+
+Avoid oversized navigation containers and pill-shaped menus.
+
+---
+
+# 06. Full-Screen Cinematic Image Hero — Extremely Important
+
+The hero must be a **FULL-BLEED IMAGE HERO**, not a split-screen layout, card-based hero, or text-only section.
+
+Use a single powerful, cinematic artist photograph covering the entire viewport.
+
+## Hero Image Direction
+
+The image should feature:
+
+- A young male rap artist.
+- Strong artistic facial expression.
+- Serious and confident attitude.
+- Contemporary underground fashion.
+- Cinematic directional lighting.
+- Deep shadows.
+- Dark atmospheric background.
+- Subtle analog film grain.
+- Premium editorial photography.
+- Natural, realistic photographic details.
+- Carefully composed negative space for typography.
+
+The photograph should feel like an official album campaign or modern cinematic movie poster.
+
+Use a replaceable editorial placeholder until I upload my real artist photograph. Do not present a placeholder person as the real MOUUNIR.
+
+Create separate desktop and mobile image positioning so the artist's face is never incorrectly cropped.
+
+## Hero Layout
+
+- Full viewport height: `100svh`.
+- Full-width edge-to-edge photography.
+- Background image using object-fit: cover.
+- No visible image container.
+- No rounded corners.
+- No white margins.
+- No unnecessary cards.
+- Subtle dark overlay to ensure text readability.
+
+Position the artist name in oversized typography toward the lower-left or bottom of the photograph.
+
+The composition should feel intentional and cinematic.
+
+## Hero Content
+
+Small editorial text:
+
+INDEPENDENT MOROCCAN ARTIST
+
+Main title:
+
+**MOUUNIR**
+
+Subtitle:
+
+RAP / HIP-HOP — MOROCCO
+
+Artistic statement:
+
+**SOUND. IDENTITY. VISION.**
+
+Primary action:
+
+LISTEN TO MY MUSIC ↗
+
+Secondary action:
+
+EXPLORE PRESS KIT ↗
+
+Bottom-left metadata:
+
+MOROCCO — INDEPENDENT ARTIST
+
+Bottom-right:
+
+SCROLL TO EXPLORE ↓
+
+Include small minimalist social platform links.
+
+Use white hero typography in both themes because the text is positioned directly over cinematic photography.
+
+## Hero Animations
+
+Create a sophisticated cinematic entrance:
+
+1. The photograph gradually reveals through a smooth cinematic mask.
+2. The image performs a very subtle slow zoom.
+3. The artist name reveals line by line or letter by letter.
+4. The subtitle appears with a staggered animation.
+5. The primary actions fade into position.
+6. The scroll indicator gently animates.
+
+When scrolling away from the hero:
+
+- Add subtle image parallax.
+- Gradually reduce the image scale.
+- Create a smooth transition into the biography section.
+
+Do not use aggressive motion, excessive effects, or distracting animations.
+
+The hero should be the strongest visual moment of the website.
+
+---
+
+# 07. About the Artist — Biography
+
+Section number:
+
+01 / THE ARTIST
+
+Main heading:
+
+**BEHIND  
+THE SOUND.**
+
+Create a modern editorial composition with a large portrait, oversized heading, small metadata, and elegant biography text.
+
+Use an asymmetric layout rather than a conventional equal two-column layout.
+
+Include:
+
+- Artist name.
+- Country and city.
+- Musical genre.
+- Artistic background.
+- Musical journey.
+- Creative philosophy.
+- Future ambitions.
+
+Editable biography:
+
+"MOUUNIR is an independent Moroccan rap artist developing a personal musical identity through sound, emotion, storytelling, and creative expression. His artistic approach connects music with visual culture and the ambition to build an authentic creative universe."
+
+Include a prominent artistic statement:
+
+**MORE THAN MUSIC.  
+A PERSONAL UNIVERSE.**
+
+Add a downloadable biography option.
+
+Do not invent personal history or career achievements.
+
+Animations:
+
+- Text reveal on scroll.
+- Masked portrait reveal.
+- Subtle image parallax.
+- Staggered metadata animation.
+
+---
+
+# 08. Artistic Universe
+
+Section number:
+
+02 / CREATIVE IDENTITY
+
+Main heading:
+
+**INSIDE  
+MY WORLD.**
+
+Create an immersive modern editorial moodboard that communicates the artist's creative universe.
+
+Include four artistic dimensions:
+
+- SOUND — Musical direction and sonic identity.
+- LYRICS — Storytelling, themes, and emotions.
+- VISUALS — Photography, artwork, and creative direction.
+- VISION — Artistic philosophy and ambitions.
+
+Use an asymmetric grid of cinematic photographs featuring:
+
+- Moroccan urban environments.
+- Analog film photography.
+- Studio environments.
+- Handwritten lyrics.
+- Artistic portraits.
+- Concrete textures.
+- Abstract artistic compositions.
+- Symbolic objects.
+
+Allow some typography to overlap the imagery.
+
+Add a large animated horizontal typography marquee:
+
+SOUND — CULTURE — IDENTITY — VISION — EXPRESSION —
+
+Use a combination of monochrome and carefully selected color photographs.
+
+This section should resemble a modern editorial fashion campaign rather than an ordinary portfolio gallery.
+
+---
+
+# 09. Music & Discography
+
+Section number:
+
+03 / THE SOUND ARCHIVE
+
+Main heading:
+
+**MADE  
+TO BE HEARD.**
+
+Create a premium modern music section inspired by contemporary record stores and artist websites.
+
+Display releases using large square album artworks in an editorial grid.
+
+Each release must contain:
+
+- Cover artwork.
+- Track or project name.
+- Release type.
+- Release date.
+- Music genre.
+- Audio preview.
+- Spotify link.
+- Apple Music link.
+- YouTube link.
+- Optional production credits.
+
+Add functional filtering:
+
+ALL / SINGLES / EPs / ALBUMS
+
+Use minimal typography and clean spacing instead of traditional rounded cards.
+
+Hover interactions:
+
+- Artwork subtly scales.
+- A play button appears over the cover.
+- Track information smoothly reveals.
+- Platform links animate into position.
+
+## Custom Music Player
+
+Create a fully functional modern music player that appears at the bottom of the screen when a track is selected.
+
+Include:
+
+- Cover artwork.
+- Artist name.
+- Track title.
+- Play/Pause.
+- Previous/Next.
+- Interactive progress bar.
+- Current time.
+- Track duration.
+- Volume control.
+- Mute.
+- Close player.
+- Optional audio waveform.
+
+Use actual HTML Audio API functionality.
+
+Only one track can play at a time.
+
+Never autoplay music.
+
+Make all audio sources easily replaceable.
+
+Do not invent official music releases or streaming links. Use clearly identified placeholder content during development.
+
+---
+
+# 10. Upcoming Project — 7 DAYS
+
+Section number:
+
+04 / THE NEXT CHAPTER
+
+Create a dedicated cinematic campaign for the upcoming EP:
+
+# 7 DAYS
+
+This section should feel like a completely immersive album launch experience within the website.
+
+## Visual Direction
+
+- A handwritten sheet of paper.
+- An elegant textured wooden table.
+- A single flower with a bent or broken stem.
+- Intimate cinematic lighting.
+- Analog photography.
+- Raw handwritten typography.
+- A thoughtful atmosphere without being excessively sad.
+- Strong visual storytelling.
+
+Use a large full-width project photograph or artwork as the main visual.
+
+Overlay oversized cinematic "7 DAYS" typography.
+
+Include:
+
+- Official EP artwork.
+- Project concept.
+- Artistic direction.
+- Musical direction.
+- Tracklist.
+- Production credits.
+- Project status.
+- Expected release date.
+- Private listening access.
+
+Use editable text for the actual concept and meaning behind the project.
+
+Do not invent track titles or release dates.
+
+Create an elegant numbered tracklist:
+
+TRACK NO. / TITLE / DURATION / PREVIEW
+
+Use TBA for unconfirmed information.
+
+Primary actions:
+
+EXPLORE THE PROJECT
+
+REQUEST PRIVATE LISTENING
+
+Animations:
+
+- Cinematic artwork reveal.
+- Large typography appearing on scroll.
+- Subtle background parallax.
+- Smooth tracklist entrance.
+- Artistic transitions between photography and text.
+
+Do not add a countdown unless a real release date is configured.
+
+---
+
+# 11. Visual Archive & Music Videos
+
+Section number:
+
+05 / VISUAL ARCHIVE
+
+Main heading:
+
+**BEYOND  
+THE SOUND.**
+
+Create an exceptional photography and video gallery.
+
+Use a modern asymmetric masonry grid with different image sizes and cinematic image ratios.
+
+Include:
+
+- Professional artist portraits.
+- Fashion-inspired photoshoots.
+- Studio photography.
+- Behind-the-scenes images.
+- Official cover artworks.
+- Music videos.
+- Creative experiments.
+
+Features:
+
+- Full-screen image lightbox.
+- Image navigation.
+- Keyboard controls.
+- Image captions.
+- Downloadable press photographs.
+- Cinematic video thumbnails.
+- Functional YouTube video modal.
+- Responsive image positioning.
+- Lazy loading.
+
+Hover animations should remain minimal and elegant.
+
+Avoid standard portfolio cards with large rounded corners.
+
+Make the section feel like a curated contemporary photography exhibition.
+
+---
+
+# 12. Audience & Statistics
+
+Section number:
+
+06 / DIGITAL PRESENCE
+
+Main heading:
+
+**THE REACH.**
+
+Create a minimal but powerful editorial statistics section.
+
+Use oversized typography, thin dividing lines, and animated numbers.
+
+Include configurable metrics for:
+
+- Spotify Monthly Listeners.
+- Total Music Streams.
+- YouTube Views.
+- Instagram Followers.
+- TikTok Followers.
+- Released Tracks.
+
+Display the last updated date.
+
+Animate the numbers when entering the viewport.
+
+Do not use conventional dashboard cards or charts unless they genuinely improve the presentation.
+
+Never invent statistics. Hide unavailable metrics or clearly indicate that the information has not been configured.
+
+---
+
+# 13. Vision & Collaboration
+
+Section number:
+
+07 / THE NEXT MOVE
+
+Main heading:
+
+**LET'S BUILD  
+SOMETHING  
+REAL.**
+
+Create a strong, sophisticated section designed specifically for music industry professionals.
+
+Include an artistic statement:
+
+"MOUUNIR is open to meaningful artistic collaborations and long-term partnerships with professionals who share a vision for authentic music, creative development, and independent expression."
+
+Present collaboration opportunities using a large numbered editorial list:
+
+01 — Record Label Partnership
+
+02 — Music Production
+
+03 — Digital Distribution
+
+04 — Marketing & Promotion
+
+05 — Artist Management
+
+06 — Creative Direction
+
+07 — Music Video Production
+
+08 — Project Development & Funding
+
+Each item should include an optional expandable description and an elegant animated arrow.
+
+On desktop, add an optional editorial image that changes depending on the selected collaboration category.
+
+Include a prominent call to action:
+
+**LET'S WORK TOGETHER ↗**
+
+Make this section feel ambitious, professional, and authentic.
+
+---
+
+# 14. Contact
+
+Section number:
+
+08 / GET IN TOUCH
+
+Main heading:
+
+**MAKE  
+SOMETHING  
+HAPPEN.**
+
+Create a modern cinematic contact section using oversized typography and an elegant minimal layout.
+
+Include:
+
+- Professional email address.
+- Professional phone number, if configured.
+- Location.
+- Instagram.
+- Spotify.
+- YouTube.
+- TikTok.
+- Business inquiries.
+- Booking inquiries.
+- Label inquiries.
+
+Create a functional contact form:
+
+- Full name.
+- Email address.
+- Company or label name.
+- Inquiry type.
+- Message.
+
+Inquiry categories:
+
+- Record Label
+- Production
+- Management
+- Booking
+- Collaboration
+- Press & Media
+- Other
+
+Use minimal input styling with thin borders and animated focus states.
+
+Include:
+
+- Form validation.
+- Loading state.
+- Error handling.
+- Real success confirmation.
+- Email fallback when no backend is configured.
+
+Never simulate successful message delivery.
+
+Use a large clickable email address as a central design element.
+
+---
+
+# 15. Private Listening Room
+
+Create a separate cinematic page:
+
+`/private-listening`
+
+This page is intended for record labels, producers, and industry professionals.
+
+Include:
+
+- Full-screen cinematic project artwork.
+- Minimal access authentication interface.
+- Project introduction.
+- Unreleased music.
+- Tracklist.
+- Private music player.
+- Production information.
+- Collaboration contact action.
+
+When Supabase is configured, implement:
+
+- Real authentication.
+- Server-side access checks.
+- Private storage.
+- Signed audio URLs.
+- Appropriate access policies.
+
+Do not store unreleased music in the public frontend.
+
+Never use a frontend-only password as real security.
+
+If no backend is connected, provide a clearly labeled development interface without exposing private music.
+
+---
+
+# 16. Downloadable Electronic Press Kit
+
+Create a dedicated route:
+
+`/press-kit`
+
+Design a premium editorial press kit that includes:
+
+- Artist cover.
+- Biography.
+- Artistic identity.
+- Discography.
+- Upcoming project.
+- Press photographs.
+- Audience statistics.
+- Collaboration opportunities.
+- Contact information.
+- Official platform links.
+
+Use a professional magazine-inspired layout.
+
+Implement print-friendly CSS with correct page breaks, readable typography, and optimized images.
+
+Allow users to:
+
+- Download an existing PDF when configured.
+- Print or Save as PDF.
+- Download approved press photographs.
+- Download artist logos and official assets.
+
+The downloadable version must look professional and remain readable outside the website.
+
+---
+
+# 17. Cinematic Footer
+
+Create a powerful footer featuring an oversized MOUUNIR wordmark spanning almost the entire screen width.
+
+Include:
+
+- Navigation links.
+- Social media platforms.
+- Music platforms.
+- Contact information.
+- Download EPK.
+- Theme switcher.
+- Back to top button.
+
+Artistic statement:
+
+**INDEPENDENT ARTIST.  
+INDEPENDENT VISION.**
+
+Copyright:
+
+© MOUUNIR — All rights reserved.
+
+Use the current year dynamically.
+
+Add a smooth typography reveal when the footer enters the viewport.
+
+Make the footer feel like the closing credits of a cinematic experience.
+
+---
+
+# 18. Animation System
+
+Use Framer Motion or another suitable modern animation library.
+
+The animation style must be cinematic, fluid, controlled, elegant, and sophisticated.
+
+Implement:
+
+- Cinematic page entrance.
+- Full-screen image reveals.
+- Mask-based transitions.
+- Staggered text reveals.
+- Character-based typography animations.
+- Scroll-triggered animations.
+- Subtle image parallax.
+- Smooth section transitions.
+- Animated navigation.
+- Animated mobile menu.
+- Refined hover interactions.
+- Magnetic desktop buttons.
+- Smooth underline animations.
+- Horizontal typography marquees.
+- Animated statistics.
+- Smooth theme transitions.
+- Animated audio player.
+- Image gallery transitions.
+- Scroll progress indicator.
+
+Use consistent easing curves and animation durations.
+
+Animations should enhance the artistic experience without interfering with functionality.
+
+Avoid:
+
+- Excessive bouncing.
+- Random animations.
+- Aggressive spinning.
+- Excessive scrolling effects.
+- Long loading screens.
+- Distracting cursor replacements.
+- Heavy animations that reduce performance.
+
+Support prefers-reduced-motion.
+
+Disable expensive effects on mobile when necessary.
+
+Keep native scrolling smooth and accessible.
+
+---
+
+# 19. Photography & Visual Assets
+
+Photography is extremely important.
+
+Use high-quality, cinematic, legally usable images with a consistent artistic direction.
+
+## Photography Style
+
+- Modern editorial portrait photography.
+- Cinematic shadows.
+- Hard directional lighting.
+- Deep contrast.
+- Subtle analog film grain.
+- Premium contemporary fashion.
+- Natural skin textures.
+- Moroccan urban culture.
+- Carefully composed backgrounds.
+- Black-and-white photography.
+- Muted colors.
+- Occasional dark red accents.
+
+Use different photographic compositions throughout the website:
+
+- Full-width landscapes.
+- Vertical artist portraits.
+- Square cover artworks.
+- Cinematic close-ups.
+- Atmospheric environmental photography.
+- Artistic detail photographs.
+
+Do not use generic corporate stock photography.
+
+Do not repeatedly reuse the same image across unrelated sections.
+
+Create a centralized asset configuration so I can replace every image with my real photography later.
+
+Provide optimized image formats such as WebP or AVIF.
+
+Use high-resolution images while maintaining fast loading performance.
+
+Clearly identify placeholder artist imagery as replaceable.
+
+---
+
+# 20. Language System
+
+Support two complete languages:
+
+- English — Default.
+- French.
+
+Create a working EN / FR language selector.
+
+Translate:
+
+- Navigation.
+- Biography.
+- Section titles.
+- Descriptions.
+- Buttons.
+- Contact forms.
+- Status messages.
+- Press kit content.
+
+Store the selected language in localStorage.
+
+Centralize translations in dedicated files.
+
+Prepare the architecture for future Arabic and RTL support.
+
+---
+
+# 21. Responsive Design
+
+The website must be perfectly responsive on desktop, laptop, tablet, and mobile.
+
+Do not simply shrink the desktop design.
+
+Create dedicated mobile compositions that maintain the cinematic artistic experience.
+
+Mobile requirements:
+
+- Full-screen image hero.
+- Correct portrait cropping.
+- Beautiful oversized typography.
+- Touch-friendly controls.
+- Full-screen navigation.
+- Responsive editorial galleries.
+- Mobile-friendly music player.
+- Optimized animation performance.
+- No horizontal overflow.
+- Excellent text readability.
+
+Test at:
+
+375px, 390px, 768px, 1024px, 1440px, and 1920px.
+
+---
+
+# 22. Technical Stack
+
+Use:
+
+- React.
+- TypeScript.
+- Vite.
+- Tailwind CSS.
+- Framer Motion.
+- Lucide Icons.
+- React Router.
+- CSS custom properties.
+- HTML Audio API.
+- Supabase only where backend functionality is required.
+
+Use clean, semantic, accessible HTML.
+
+Create reusable components with strong TypeScript typing.
+
+Avoid unnecessary dependencies and platform-specific restrictions.
+
+The complete code must be easy to download, maintain, and develop independently using VS Code.
+
+---
+
+# 23. Project Architecture
+
+Organize the source code professionally.
+
+```text
+src/
+├── assets/
+│   ├── images/
+│   ├── covers/
+│   ├── textures/
+│   └── logos/
+├── components/
+│   ├── layout/
+│   ├── navigation/
+│   ├── animations/
+│   ├── music/
+│   ├── ui/
+│   └── sections/
+│       ├── Hero.tsx
+│       ├── About.tsx
+│       ├── ArtisticUniverse.tsx
+│       ├── Discography.tsx
+│       ├── UpcomingProject.tsx
+│       ├── VisualGallery.tsx
+│       ├── Statistics.tsx
+│       ├── Collaboration.tsx
+│       └── Contact.tsx
+├── pages/
+│   ├── Home.tsx
+│   ├── PressKit.tsx
+│   ├── PrivateListening.tsx
+│   └── NotFound.tsx
+├── config/
+│   └── siteConfig.ts
+├── data/
+│   ├── artist.ts
+│   ├── discography.ts
+│   ├── projects.ts
+│   ├── gallery.ts
+│   └── statistics.ts
+├── translations/
+│   ├── en.ts
+│   └── fr.ts
+├── hooks/
+├── context/
+├── services/
+├── styles/
+├── types/
+├── utils/
+├── App.tsx
+└── main.tsx
+
+public/
+├── images/
+├── audio/
+│   └── public-previews/
+├── press-kit/
+└── favicon.svg
+```
+
+Separate all editable artist data from the UI components.
+
+I should be able to update the following without modifying component code:
+
+- Artist biography.
+- Hero photograph.
+- Photography gallery.
+- Album covers.
+- Music tracks.
+- Audio files.
+- Project details.
+- Statistics.
+- Contact information.
+- Social links.
+- Streaming links.
+
+---
+
+# 24. SEO, Accessibility & Performance
+
+Implement:
+
+- Professional page titles.
+- Meta descriptions.
+- Open Graph metadata.
+- Social sharing image.
+- Canonical URL configuration.
+- Sitemap.
+- Robots.txt.
+- Artist structured data.
+- Custom favicon.
+- Semantic heading hierarchy.
+
+Accessibility requirements:
+
+- Keyboard navigation.
+- Visible focus states.
+- Accessible dialogs.
+- Accessible audio controls.
+- Appropriate image alt text.
+- Sufficient color contrast.
+- Reduced motion support.
+- Accessible contact forms.
+
+Performance requirements:
+
+- Optimized hero image loading.
+- Responsive images.
+- Lazy-loaded gallery images.
+- Route-based code splitting.
+- Optimized font loading.
+- Efficient animations.
+- Minimal layout shifts.
+- No console errors.
+- No broken links.
+
+Aim for excellent Lighthouse performance, accessibility, SEO, and best-practice scores.
+
+---
+
+# 25. Source Code Export & Ownership
+
+I want to download the complete project after development and continue improving it independently.
+
+Make the entire project compatible with GitHub export.
+
+Include:
+
+- Complete React source code.
+- All components and styles.
+- Configuration files.
+- Assets.
+- package.json.
+- README.md.
+- `.env.example` when required.
+- Local development instructions.
+- Deployment instructions.
+- Documentation for changing artist content.
+- Documentation for replacing photography and music.
+- Backend configuration instructions.
+
+The project must support:
+
+```bash
+npm install
+npm run dev
+npm run build
+npm run preview
+```
+
+Ensure compatibility with VS Code, Vercel, and Netlify.
+
+Do not hardcode credentials, secrets, or private API keys.
+
+Do not make the website unnecessarily dependent on Lovable-specific services.
+
+---
+
+# 26. Final Design Requirements
+
+Do not deliver an ordinary artist portfolio.
+
+Deliver a modern, cinematic, immersive digital artist experience that could belong to an internationally recognized creative studio.
+
+The homepage must immediately impress visitors through its full-screen photographic hero, exceptional typography, professional art direction, and elegant animations.
+
+Prioritize:
+
+- Cinematic full-screen photography.
+- Modern visual design.
+- Exceptional typography.
+- Strong artistic personality.
+- Beautiful Dark and Light modes.
+- Fluid animations.
+- Editorial layouts.
+- Professional music presentation.
+- Responsive functionality.
+- Maintainable source code.
+
+Use meaningful editable placeholders wherever real artist information is missing.
+
+Do not invent achievements, statistics, affiliations, music releases, or personal history.
+
+Verify that all buttons, navigation, theme switching, language switching, music playback, galleries, contact features, and press kit features work correctly.
+
+Build the complete website now. Do not provide only a design proposal, wireframe, or explanation. Implement the actual functional website with all sections and routes.
+
+---
+
+**PROJECT INFORMATION**
+
+Artist Name: MOUUNIR
+
+Country: Morocco
+
+Genre: Rap / Hip-Hop
+
+Artist Status: Independent
+
+Upcoming EP: 7 DAYS
+
+Design Style: Modern / Cinematic / Editorial / Minimalist / Premium
+
+Hero Style: Full-Screen Cinematic Photography
+
+Themes: Dark Mode + Light Mode
+
+Languages: English + French
+
+Purpose: Official Artist Website + Electronic Press Kit + Record Label Presentation
+
+**Final creative principle: Every screen should feel like a cinematic frame, every section like a carefully designed editorial composition, and the entire website like a distinctive artistic universe.**
