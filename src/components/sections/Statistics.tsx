@@ -3,7 +3,10 @@ import { useInView, useReducedMotion } from 'motion/react';
 import { statisticsConfig } from '../../data/statistics';
 import { useLanguage } from '../../context/LanguageContext';
 import { Reveal } from '../animations/Reveal';
-import { formatCompactNumber } from '../../utils/formatters';
+const metricNumberFormat = new Intl.NumberFormat('en-US', {
+  notation: 'compact',
+  maximumFractionDigits: 1,
+});
 
 function AnimatedCounter({ value }: { value: number }) {
   const ref = useRef<HTMLSpanElement | null>(null);
@@ -38,7 +41,7 @@ function AnimatedCounter({ value }: { value: number }) {
 
   return (
     <span ref={ref} className="tabular-nums">
-      {formatCompactNumber(displayValue)}
+      {metricNumberFormat.format(displayValue)}
     </span>
   );
 }
@@ -70,15 +73,12 @@ export function Statistics() {
                   {pick(statisticsConfig.lastUpdated)}
                 </span>
               </p>
-              <p className="font-mono-meta text-[11px] text-[var(--text-secondary)] max-w-md lg:ml-auto">
-                {t.stats.configHint}
-              </p>
             </div>
           </Reveal>
         </div>
 
         {/* Hairline Editorial Metrics Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 border-t border-l border-[var(--border-subtle)]">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 border-t border-l border-[var(--border-subtle)]">
           {statisticsConfig.metrics.map((metric, idx) => (
             <Reveal
               key={metric.id}

@@ -7,7 +7,7 @@ import type { UpcomingProjectData } from '../types';
  */
 export const upcomingProject: UpcomingProjectData = {
   id: '7-days',
-  title: '7 DAYS',
+  title: '7Days',
   subtitle: {
     en: 'UPCOMING EP PROJECT',
     fr: 'PROCHAIN PROJET EP',
@@ -17,14 +17,14 @@ export const upcomingProject: UpcomingProjectData = {
     fr: 'EN DÉVELOPPEMENT / PRÉ-SORTIE',
   },
   expectedRelease: 'TBA',
-  artworkUrl: '/src/assets/images/ep_seven_days_still_life_1796645665803.jpg',
+  artworkUrl: `${import.meta.env.BASE_URL}assets/next.png`,
   concept: {
-    en: '7 DAYS is an intimate upcoming EP built around reflection, transition, and quiet endurance. Represented visually by a handwritten page on aged timber and a single flower with a bent stem, the project examines what endures after pressure—capturing seven emotional chapters without theatrical excess.',
-    fr: '7 DAYS est un projet EP intime consacré à l’introspection, la transition et l’endurance silencieuse. Incarné visuellement par une feuille manuscrite sur un bois patiné et une fleur à la tige courbée, le projet explore ce qui persiste après l’épreuve—saisissant sept chapitres émotionnels sans artifice.',
+    en: '7Days marks the next chapter in MOUUNIR’s artistic journey. An upcoming EP shaped by melodic rap, introspection, and emotional storytelling, it brings personal experiences into a shared space between sound and feeling.',
+    fr: '7Days marque le prochain chapitre du parcours artistique de MOUUNIR. Porté par le rap mélodique, l’introspection et une narration sensible, cet EP à venir transforme les expériences personnelles en un espace de rencontre entre le son et l’émotion.',
   },
   artisticDirection: {
-    en: 'Analog 35mm still-life photography, handwritten paper textures, weathered dark wood, and disciplined typographic restraint—balancing raw vulnerability with quiet dignity.',
-    fr: 'Photographie argentique 35mm de nature morte, textures de papier manuscrit, bois sombre patiné et sobriété typographique—alliant vulnérabilité brute et dignité.',
+    en: 'The artwork pairs sculpted black lettering with raw waveforms on a textured ivory background. Each line becomes a visual trace of the music, connecting the EP’s identity to the shape and movement of sound.',
+    fr: 'Le visuel associe des lettres noires sculptées à des formes d’ondes brutes sur un fond ivoire texturé. Chaque ligne devient une trace visuelle de la musique, reliant l’identité de l’EP à la forme et au mouvement du son.',
   },
   musicalDirection: {
     en: 'Sparse low-end weight, warm organic instrumentation, unhurried vocal delivery, and atmospheric pacing crafted for late-night listening.',

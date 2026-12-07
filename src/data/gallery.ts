@@ -41,7 +41,7 @@ export const galleryItems: GalleryItem[] = [
     id: 'vis-03',
     type: 'photo',
     category: 'editorial',
-    title: { en: 'Casablanca Geometry — Concrete & Shadow', fr: 'Géométrie Casablanca — Béton & Ombre' },
+    title: { en: 'Agadir Geometry — Concrete & Shadow', fr: 'Géométrie Agadir — Béton & Ombre' },
     caption: {
       en: 'Urban Moroccan architectural lines captured in hard midday contrast.',
       fr: 'Lignes architecturales urbaines marocaines saisies en contraste franc.',

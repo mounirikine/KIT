@@ -51,12 +51,15 @@ export function Hero() {
       >
         <motion.img
           src={artistAssets.heroCampaign.desktopUrl}
-          alt="MOUUNIR — Editorial Campaign Photograph Placeholder"
-          referrerPolicy="no-referrer"
+          alt="MOUUNIR wearing sunglasses under blue lighting"
+          width={900}
+          height={1600}
+          loading="eager"
+          fetchPriority="high"
           initial={prefersReduced ? undefined : { scale: 1.07 }}
           animate={prefersReduced ? undefined : { scale: 1 }}
           transition={{ duration: 7, ease: 'easeOut' }}
-          className="w-full h-full object-cover object-[72%_18%] md:object-[64%_20%]"
+          className="w-full h-full object-cover object-[65%_43%] md:object-[50%_43%]"
         />
       </motion.div>
 

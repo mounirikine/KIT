@@ -9,14 +9,14 @@ export const siteConfig = {
   artistName: 'MOUUNIR',
   tagline: 'SOUND. IDENTITY. VISION.',
   country: 'Morocco',
-  city: 'Casablanca / Morocco',
+  city: 'Agadir / Morocco',
   status: 'Independent Artist',
   genre: 'Rap / Hip-Hop',
 
   contact: {
-    email: 'contact@mouunir.com',
-    bookingEmail: 'booking@mouunir.com',
-    labelEmail: 'labels@mouunir.com',
+    email: 'mvner20@gmail.com',
+    bookingEmail: 'mvner20@gmail.com',
+    labelEmail: 'mvner20@gmail.com',
     phone: null as string | null, // Set e.g. '+212 6 00 00 00 00' when ready
     location: 'Morocco',
   },
@@ -47,35 +47,35 @@ export const siteConfig = {
       id: 'instagram',
       label: 'Instagram',
       shortLabel: 'IG',
-      url: null, // Replace with 'https://instagram.com/...' when live
-      handle: '@mouunir',
+      url: 'https://www.instagram.com/mouunir_1/',
+      handle: '@mouunir_1',
     },
     {
       id: 'spotify',
       label: 'Spotify',
       shortLabel: 'SP',
-      url: null, // Replace with official Spotify artist URL
+      url: 'https://open.spotify.com/artist/27uuitFzPYAKqexN3QF9eH?si=sek-cfi5QiCuIzyI5qSj0w',
       handle: 'MOUUNIR',
     },
     {
       id: 'youtube',
       label: 'YouTube',
       shortLabel: 'YT',
-      url: null, // Replace with official YouTube channel URL
+      url: 'https://www.youtube.com/channel/UC99I0utxt6VPPR_lTcJHFLw',
       handle: 'MOUUNIR',
     },
     {
       id: 'tiktok',
       label: 'TikTok',
       shortLabel: 'TT',
-      url: null, // Replace with official TikTok URL
-      handle: '@mouunir',
+      url: 'https://www.tiktok.com/@mvner1?lang=en',
+      handle: '@mvner1',
     },
     {
       id: 'appleMusic',
       label: 'Apple Music',
       shortLabel: 'AM',
-      url: null, // Replace with official Apple Music URL
+      url: 'https://music.apple.com/us/artist/mouunir/1817704470',
       handle: 'MOUUNIR',
     },
   ] as SocialPlatformLink[],

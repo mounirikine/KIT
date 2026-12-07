@@ -65,7 +65,7 @@ export function ArtisticUniverse() {
             </ImageMaskReveal>
           </div>
 
-          {/* Plate 2: Casablanca Urban Monochrome */}
+          {/* Plate 2: Agadir Urban Monochrome */}
           <div className="md:col-span-5 flex flex-col gap-6 lg:gap-8">
             <ImageMaskReveal delay={0.1}>
               <div className="relative aspect-[4/3] border border-[var(--border-subtle)]">

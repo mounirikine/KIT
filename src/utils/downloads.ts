@@ -1,4 +1,5 @@
 import { artistProfile } from '../data/artist';
+import { artistBiography } from '../data/artistBiography';
 import { siteConfig } from '../config/siteConfig';
 import type { LanguageCode } from '../types';
 
@@ -13,15 +14,22 @@ export function downloadBiographyText(language: LanguageCode) {
     `${isFr ? 'Origine' : 'Origin'}: ${artistProfile.city[language]}`,
     `${isFr ? 'Statut' : 'Status'}: ${artistProfile.status[language]}`,
     '',
-    artistProfile.biographyLead[language],
+    artistBiography.name,
+    artistBiography.subtitle[language],
     '',
-    artistProfile.biographyExtended[language],
+    isFr ? 'DERRIÈRE LE SON.' : 'BEHIND THE SOUND.',
+    '',
+    ...artistBiography.intro.flatMap((paragraph) => [paragraph[language], '']),
+    ...artistBiography.sections.flatMap((section) => [section.title[language], '', ...section.paragraphs.flatMap((paragraph) => [paragraph[language], ''])]),
     '',
     `"${artistProfile.artisticStatement.line1[language]} ${artistProfile.artisticStatement.line2[language]}"`,
     '',
+    artistBiography.closing[language],
+    '',
+    artistBiography.attribution[language],
+    '',
     `Contact: ${siteConfig.contact.email}`,
     `Booking: ${siteConfig.contact.bookingEmail}`,
-    `Labels: ${siteConfig.contact.labelEmail}`,
   ].join('\n');
 
   const blob = new Blob([content], { type: 'text/plain;charset=utf-8' });

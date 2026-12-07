@@ -1,24 +1,26 @@
 import type { CollaborationOpportunity } from '../types';
+import { artistBiography } from './artistBiography';
 
 /**
  * Centralized Artist Assets & Biography Configuration.
  * Replace image paths with your real photography in src/assets/images/ or public/images/.
  */
 export const artistAssets = {
-  // Replaceable editorial placeholder until real campaign photography is uploaded
+  // Public assets are served from the app's base URL, without a /public prefix.
   heroCampaign: {
-    desktopUrl: '/src/assets/images/hero_mouunir_campaign_1796645665042.jpg',
-    mobileUrl: '/src/assets/images/hero_mouunir_campaign_1796645665042.jpg',
-    isPlaceholder: true,
+    desktopUrl: `${import.meta.env.BASE_URL}assets/hero.png`,
+    mobileUrl: `${import.meta.env.BASE_URL}assets/hero.png`,
+    isPlaceholder: false,
     caption: {
-      en: 'Editorial Campaign Placeholder — Replace with official MOUUNIR portrait',
-      fr: 'Visuel Éditorial Provisoire — À remplacer par la photographie officielle de MOUUNIR',
+      en: 'MOUUNIR campaign portrait',
+      fr: 'Portrait de campagne de MOUUNIR',
     },
   },
   aboutPortrait: {
-    url: '/src/assets/images/about_artist_portrait_1796645664883.jpg',
-    isPlaceholder: true,
+    url: `${import.meta.env.BASE_URL}assets/about.jpeg`,
+    isPlaceholder: false,
   },
+  pressPortrait: `${import.meta.env.BASE_URL}assets/kit2.jpg`,
   universeStudio: '/src/assets/images/universe_studio_session_1796645665144.jpg',
   universeUrban: '/src/assets/images/universe_urban_architecture_1796645666329.jpg',
   sevenDaysArtwork: '/src/assets/images/ep_seven_days_still_life_1796645665803.jpg',
@@ -28,18 +30,15 @@ export const artistAssets = {
 export const artistProfile = {
   name: 'MOUUNIR',
   country: { en: 'Morocco', fr: 'Maroc' },
-  city: { en: 'Casablanca / Morocco', fr: 'Casablanca / Maroc' },
-  genre: { en: 'Rap / Hip-Hop', fr: 'Rap / Hip-Hop' },
+  city: { en: 'Agadir / Morocco', fr: 'Agadir / Maroc' },
+  genre: { en: 'Melodic Rap / Hip-Hop', fr: 'Rap mélodique / Hip-Hop' },
   status: { en: 'Independent Artist', fr: 'Artiste Indépendant' },
 
-  biographyLead: {
-    en: 'MOUUNIR is an independent Moroccan rap artist developing a personal musical identity through sound, emotion, storytelling, and creative expression. His artistic approach connects music with visual culture and the ambition to build an authentic creative universe.',
-    fr: 'MOUUNIR est un artiste rap marocain indépendant qui développe une identité musicale personnelle à travers le son, l’émotion, la narration et l’expression créative. Son approche artistique relie la musique à la culture visuelle avec l’ambition de bâtir un univers créatif authentique.',
-  },
+  biographyLead: artistBiography.intro[0],
 
   biographyExtended: {
-    en: 'Working independently from Morocco, MOUUNIR approaches every record as a cohesive chapter—combining raw lyrical introspection, contemporary hip-hop production, and disciplined visual art direction. Rather than chasing fleeting trends, the focus remains on permanence, sonic character, and cross-disciplinary storytelling.',
-    fr: 'Évoluant de manière indépendante depuis le Maroc, MOUUNIR aborde chaque morceau comme un chapitre cohérent—alliant introspection lyrique brute, production hip-hop contemporaine et direction artistique rigoureuse. Loin des tendances éphémères, son travail privilégie la durabilité, la signature sonore et une narration pluridisciplinaire.',
+    en: artistBiography.intro.slice(1).map((paragraph) => paragraph.en).join('\n\n'),
+    fr: artistBiography.intro.slice(1).map((paragraph) => paragraph.fr).join('\n\n'),
   },
 
   artisticStatement: {

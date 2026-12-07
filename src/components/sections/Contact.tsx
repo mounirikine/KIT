@@ -166,20 +166,6 @@ export function Contact({ preselectedCategory }: ContactProps) {
 
               <div className="pb-5 border-b border-[var(--border-subtle)]">
                 <dt className="font-mono-meta text-[11px] tracking-[0.2em] text-[var(--text-secondary)] mb-1.5">
-                  {t.contact.labelDesk}
-                </dt>
-                <dd className="font-body text-base font-semibold">
-                  <a
-                    href={`mailto:${siteConfig.contact.labelEmail}`}
-                    className="hover:text-[var(--accent)] transition-colors"
-                  >
-                    {siteConfig.contact.labelEmail}
-                  </a>
-                </dd>
-              </div>
-
-              <div className="pb-5 border-b border-[var(--border-subtle)]">
-                <dt className="font-mono-meta text-[11px] tracking-[0.2em] text-[var(--text-secondary)] mb-1.5">
                   {t.contact.bookingLabel}
                 </dt>
                 <dd className="font-body text-base font-semibold">

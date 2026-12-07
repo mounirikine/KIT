@@ -19,7 +19,6 @@ export function Footer() {
     { href: '/#about', label: t.nav.about },
     { href: '/#music', label: t.nav.music },
     { href: '/#projects', label: t.nav.projects },
-    { href: '/#visuals', label: t.nav.visuals },
     { href: '/#contact', label: t.nav.contact },
   ];
 
@@ -127,12 +126,6 @@ export function Footer() {
               >
                 {siteConfig.contact.email}
               </a>
-              <a
-                href={`mailto:${siteConfig.contact.labelEmail}`}
-                className="block text-[var(--text-secondary)] hover:text-[var(--accent)] transition-colors"
-              >
-                {siteConfig.contact.labelEmail}
-              </a>
             </div>
             <div className="pt-3 flex flex-col gap-2">
               <Link
@@ -140,13 +133,6 @@ export function Footer() {
                 className="inline-flex items-center justify-between px-4 py-2.5 border border-[var(--border-subtle)] hover:border-[var(--accent)] font-mono-meta text-[11px] tracking-[0.16em] transition-colors"
               >
                 <span>{t.nav.downloadEpk}</span>
-                <ArrowUpRight className="w-3.5 h-3.5" />
-              </Link>
-              <Link
-                to="/private-listening"
-                className="inline-flex items-center justify-between px-4 py-2.5 border border-[var(--border-subtle)] hover:border-[var(--accent)] font-mono-meta text-[11px] tracking-[0.16em] transition-colors"
-              >
-                <span>{t.nav.privateRoom}</span>
                 <ArrowUpRight className="w-3.5 h-3.5" />
               </Link>
             </div>

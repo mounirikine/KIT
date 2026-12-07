@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 
-const SECTION_IDS = ['home', 'about', 'universe', 'music', 'projects', 'visuals', 'stats', 'collaboration', 'contact'];
+const SECTION_IDS = ['home', 'latest-release', 'about', 'projects', 'universe', 'upcoming-project', 'stats', 'contact'];
 
 export function useActiveSection() {
   const [activeId, setActiveId] = useState<string>('home');

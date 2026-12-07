@@ -31,12 +31,12 @@ export const en = {
       genre: 'GENRE',
       status: 'STATUS',
     },
-    downloadBio: 'DOWNLOAD BIOGRAPHY (.TXT)',
-    viewPressKit: 'FULL PRESS KIT',
+    downloadBio: 'DOWNLOAD ARTIST BIOGRAPHY (.TXT)',
+    viewPressKit: 'VIEW FULL PRESS KIT',
     portraitNote: 'Editorial Portrait Placeholder — Replace in src/data/artist.ts',
   },
   universe: {
-    sectionNumber: '02 · CREATIVE IDENTITY',
+    sectionNumber: '03 · CREATIVE IDENTITY',
     headingLine1: 'INSIDE',
     headingLine2: 'MY WORLD.',
     marquee: 'SOUND — CULTURE — IDENTITY — VISION — EXPRESSION — ',
@@ -44,7 +44,7 @@ export const en = {
       'Four pillars form the foundation of MOUUNIR’s creative direction—connecting sonic architecture, personal storytelling, analog visual discipline, and independent strategy.',
     plateCaptions: {
       studio: 'Late-Night Recording Console · Analog Texture',
-      urban: 'Casablanca Concrete Geometry · Field Study',
+      urban: 'Agadir Concrete Geometry · Field Study',
       stillLife: '7 DAYS Editorial Frame · Paper & Bent Stem',
     },
   },
@@ -99,7 +99,7 @@ export const en = {
     listenSketch: 'PLAY SKETCH',
   },
   visuals: {
-    sectionNumber: '05 · VISUAL ARCHIVE',
+    sectionNumber: '06 · VISUAL ARCHIVE',
     headingLine1: 'BEYOND',
     headingLine2: 'THE SOUND.',
     downloadPhoto: 'DOWNLOAD PRESS PHOTO',
@@ -112,7 +112,7 @@ export const en = {
     lightboxNext: 'NEXT',
   },
   stats: {
-    sectionNumber: '06 · DIGITAL PRESENCE',
+    sectionNumber: '05 · DIGITAL PRESENCE',
     heading: 'THE REACH.',
     lastUpdatedLabel: 'LAST UPDATED',
     notConfiguredLabel: 'NOT CONFIGURED',
@@ -130,7 +130,7 @@ export const en = {
     inquireCategory: 'INQUIRE ABOUT THIS',
   },
   contact: {
-    sectionNumber: '08 · GET IN TOUCH',
+    sectionNumber: '06 · GET IN TOUCH',
     headingLine1: 'MAKE',
     headingLine2: 'SOMETHING',
     headingLine3: 'HAPPEN.',
@@ -163,10 +163,10 @@ export const en = {
       ],
       validationError: 'Please complete your name, a valid email address, and your message.',
       mailtoSuccess:
-        'Your email client has been opened with your inquiry details. No backend server is connected in this static build—please send directly via your email client or email contact@mouunir.com.',
+        'Your email client has been opened with your inquiry details. No backend server is connected in this static build—please send directly via your email client or email mvner20@gmail.com.',
       serverSuccess: 'Your inquiry has been transmitted successfully. Thank you for reaching out.',
       serverError:
-        'Unable to reach the configured submission endpoint. You can send your message directly to contact@mouunir.com.',
+        'Unable to reach the configured submission endpoint. You can send your message directly to mvner20@gmail.com.',
       copyEmail: 'COPY EMAIL',
       copiedEmail: 'COPIED',
     },

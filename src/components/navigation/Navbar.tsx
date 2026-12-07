@@ -39,7 +39,6 @@ export function Navbar() {
     { id: 'about', label: t.nav.about },
     { id: 'music', label: t.nav.music },
     { id: 'projects', label: t.nav.projects },
-    { id: 'visuals', label: t.nav.visuals },
     { id: 'contact', label: t.nav.contact },
   ];
 

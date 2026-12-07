@@ -38,7 +38,7 @@ export const fr: TranslationDictionary = {
     portraitNote: 'Portrait Éditorial Provisoire — Remplacer dans src/data/artist.ts',
   },
   universe: {
-    sectionNumber: '02 · IDENTITÉ CRÉATIVE',
+    sectionNumber: '03 · IDENTITÉ CRÉATIVE',
     headingLine1: 'DANS MON',
     headingLine2: 'UNIVERS.',
     marquee: 'SON — CULTURE — IDENTITÉ — VISION — EXPRESSION — ',
@@ -46,7 +46,7 @@ export const fr: TranslationDictionary = {
       'Quatre piliers structurent la direction créative de MOUUNIR—unissant architecture sonore, narration intime, exigence visuelle argentique et stratégie indépendante.',
     plateCaptions: {
       studio: 'Console Nocturne · Texture Analogique',
-      urban: 'Géométrie Brutaliste · Casablanca',
+      urban: 'Géométrie Brutaliste · Agadir',
       stillLife: 'Cadre 7 DAYS · Papier & Fleur Courbée',
     },
   },
@@ -101,7 +101,7 @@ export const fr: TranslationDictionary = {
     listenSketch: 'ÉCOUTER L’ESQUISSE',
   },
   visuals: {
-    sectionNumber: '05 · ARCHIVE VISUELLE',
+    sectionNumber: '06 · ARCHIVE VISUELLE',
     headingLine1: 'AU-DELÀ',
     headingLine2: 'DU SON.',
     downloadPhoto: 'TÉLÉCHARGER PHOTO PRESSE',
@@ -114,7 +114,7 @@ export const fr: TranslationDictionary = {
     lightboxNext: 'SUIVANT',
   },
   stats: {
-    sectionNumber: '06 · PRÉSENCE DIGITALE',
+    sectionNumber: '05 · PRÉSENCE DIGITALE',
     heading: 'L’AUDIENCE.',
     lastUpdatedLabel: 'DERNIÈRE MISE À JOUR',
     notConfiguredLabel: 'NON CONFIGURÉ',
@@ -132,7 +132,7 @@ export const fr: TranslationDictionary = {
     inquireCategory: 'DISCUTER DE CET AXE',
   },
   contact: {
-    sectionNumber: '08 · PRENDRE CONTACT',
+    sectionNumber: '06 · PRENDRE CONTACT',
     headingLine1: 'PASSER',
     headingLine2: 'À L’ACTION',
     headingLine3: 'ENSEMBLE.',
@@ -165,10 +165,10 @@ export const fr: TranslationDictionary = {
       ],
       validationError: 'Veuillez renseigner votre nom, une adresse email valide et votre message.',
       mailtoSuccess:
-        'Votre messagerie a été ouverte avec les détails de votre demande. Aucun serveur backend n’est connecté sur cette version statique—envoyez le message depuis votre client mail ou à contact@mouunir.com.',
+        'Votre messagerie a été ouverte avec les détails de votre demande. Aucun serveur backend n’est connecté sur cette version statique—envoyez le message depuis votre client mail ou à mvner20@gmail.com.',
       serverSuccess: 'Votre demande a bien été transmise. Merci pour votre message.',
       serverError:
-        'Impossible de joindre le serveur configuré. Vous pouvez écrire directement à contact@mouunir.com.',
+        'Impossible de joindre le serveur configuré. Vous pouvez écrire directement à mvner20@gmail.com.',
       copyEmail: 'COPIER L’EMAIL',
       copiedEmail: 'COPIÉ',
     },
