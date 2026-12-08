@@ -78,5 +78,12 @@ export const siteConfig = {
       url: 'https://music.apple.com/us/artist/mouunir/1817704470',
       handle: 'MOUUNIR',
     },
+    {
+      id: 'soundcloud',
+      label: 'SoundCloud',
+      shortLabel: 'SC',
+      url: 'https://soundcloud.com/mouunir-10009133',
+      handle: 'MOUUNIR',
+    },
   ] as SocialPlatformLink[],
 };

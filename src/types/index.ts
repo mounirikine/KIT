@@ -10,7 +10,7 @@ export interface LocalizedText {
 }
 
 export interface SocialPlatformLink {
-  id: 'instagram' | 'spotify' | 'youtube' | 'tiktok' | 'appleMusic';
+  id: 'instagram' | 'spotify' | 'youtube' | 'tiktok' | 'appleMusic' | 'soundcloud';
   label: string;
   shortLabel: string;
   url: string | null;

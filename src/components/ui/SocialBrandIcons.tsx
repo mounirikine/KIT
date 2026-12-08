@@ -95,6 +95,17 @@ export function AppleMusicLogo({ className = 'w-5 h-5' }: { className?: string }
   );
 }
 
+export function SoundCloudLogo({ className = 'w-5 h-5' }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 24 24" className={className} aria-hidden="true">
+      <g stroke="#FF5500" strokeWidth="1.3" strokeLinecap="round">
+        <path d="M1 13v3M3.5 11.5v6M6 9.5v8M8.5 10.5v7M11 7.5v10" />
+      </g>
+      <path d="M13 7.1a5.5 5.5 0 0 1 8 4.6 3 3 0 1 1 .2 6H13z" fill="#FF5500" />
+    </svg>
+  );
+}
+
 export function SocialBrandIcon({
   id,
   className = 'w-5 h-5',
@@ -113,6 +124,8 @@ export function SocialBrandIcon({
       return <TikTokLogo className={className} />;
     case 'appleMusic':
       return <AppleMusicLogo className={className} />;
+    case 'soundcloud':
+      return <SoundCloudLogo className={className} />;
   }
 }
 
